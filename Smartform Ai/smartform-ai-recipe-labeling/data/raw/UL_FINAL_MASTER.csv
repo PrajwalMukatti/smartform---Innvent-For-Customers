@@ -1,0 +1,136 @@
+RECIPE_ID,PRODUCT_NAME,REGION,INGREDIENT_ID,INGREDIENT_NAME,UNIT_COST_USD,AVAILABILITY
+REC-001,Hellmann's Real Mayonnaise,US,ING-001,Refined Soybean Oil,2.2,In Stock
+REC-001,Hellmann's Real Mayonnaise,US,ING-002,Water,0.0,In Stock
+REC-001,Hellmann's Real Mayonnaise,US,ING-003,Whole Eggs & Egg Yolks,2.5,Low Stock
+REC-001,Hellmann's Real Mayonnaise,US,ING-004,Vinegar,0.4,In Stock
+REC-001,Hellmann's Real Mayonnaise,US,ING-005,Salt,0.1,In Stock
+REC-001,Hellmann's Real Mayonnaise,US,ING-006,Sugar,0.4,In Stock
+REC-001,Hellmann's Real Mayonnaise,US,ING-007,Lemon Juice Concentrate,1.2,Low Stock
+REC-001,Hellmann's Real Mayonnaise,US,ING-008,Natural Flavors,0.8,In Stock
+REC-001,Hellmann's Real Mayonnaise,US,ING-009,Preservative (EDTA),0.5,In Stock
+REC-002,Hellmann's Light Mayonnaise,Europe,ING-001,Refined Soybean Oil,2.2,In Stock
+REC-002,Hellmann's Light Mayonnaise,Europe,ING-002,Water,0.0,In Stock
+REC-002,Hellmann's Light Mayonnaise,Europe,ING-004,Vinegar,0.4,In Stock
+REC-002,Hellmann's Light Mayonnaise,Europe,ING-005,Salt,0.1,In Stock
+REC-002,Hellmann's Light Mayonnaise,Europe,ING-006,Sugar,0.4,In Stock
+REC-002,Hellmann's Light Mayonnaise,Europe,ING-051,Modified Starch,1.1,In Stock
+REC-002,Hellmann's Light Mayonnaise,Europe,ING-052,Xanthan Gum,1.6,In Stock
+REC-002,Hellmann's Light Mayonnaise,Europe,ING-053,Potato Fiber,1.4,In Stock
+REC-003,Knorr Vegetable Bouillon,Europe,ING-010,Salt,0.1,In Stock
+REC-003,Knorr Vegetable Bouillon,Europe,ING-011,Monosodium Glutamate (MSG),0.9,In Stock
+REC-003,Knorr Vegetable Bouillon,Europe,ING-012,Palm Oil,1.3,Out of Stock
+REC-003,Knorr Vegetable Bouillon,Europe,ING-013,Corn Starch,0.7,In Stock
+REC-003,Knorr Vegetable Bouillon,Europe,ING-014,Dehydrated Vegetables Mix,1.9,Out of Stock
+REC-003,Knorr Vegetable Bouillon,Europe,ING-015,Spices & Herbs,0.6,In Stock
+REC-003,Knorr Vegetable Bouillon,Europe,ING-016,Caramel Color,0.5,In Stock
+REC-003,Knorr Vegetable Bouillon,Europe,ING-017,TBHQ,0.8,Low Stock
+REC-003,Knorr Vegetable Bouillon,Europe,ING-018,Sugar,0.4,In Stock
+REC-004,Knorr Chicken Bouillon,Asia,ING-010,Salt,0.1,In Stock
+REC-004,Knorr Chicken Bouillon,Asia,ING-011,Monosodium Glutamate (MSG),0.9,In Stock
+REC-004,Knorr Chicken Bouillon,Asia,ING-054,Chicken Powder,2.5,Low Stock
+REC-004,Knorr Chicken Bouillon,Asia,ING-013,Corn Starch,0.7,In Stock
+REC-004,Knorr Chicken Bouillon,Asia,ING-055,Hydrolyzed Vegetable Protein,2.2,In Stock
+REC-004,Knorr Chicken Bouillon,Asia,ING-056,Onion Flakes,0.6,In Stock
+REC-004,Knorr Chicken Bouillon,Asia,ING-016,Caramel Color,0.5,In Stock
+REC-004,Knorr Chicken Bouillon,Asia,ING-017,TBHQ,0.8,Low Stock
+REC-005,Kissan Mixed Fruit Jam,Asia,ING-020,Mixed Fruit Pulp Blend,2.5,Low Stock
+REC-005,Kissan Mixed Fruit Jam,Asia,ING-021,Pectin (Thickener),1.0,In Stock
+REC-005,Kissan Mixed Fruit Jam,Asia,ING-022,Citric Acid,0.5,In Stock
+REC-005,Kissan Mixed Fruit Jam,Asia,ING-023,Potassium Sorbate,0.8,In Stock
+REC-005,Kissan Mixed Fruit Jam,Asia,ING-024,Artificial Colors & Flavors,0.6,Out of Stock
+REC-006,Kissan Mango Jam,Asia,ING-019,Sugar,0.4,In Stock
+REC-006,Kissan Mango Jam,Asia,ING-057,Mango Pulp,2.2,Low Stock
+REC-006,Kissan Mango Jam,Asia,ING-021,Pectin (Thickener),1.0,In Stock
+REC-006,Kissan Mango Jam,Asia,ING-022,Citric Acid,0.5,In Stock
+REC-006,Kissan Mango Jam,Asia,ING-023,Potassium Sorbate,0.8,In Stock
+REC-007,Lipton Black Tea,Asia,ING-025,Black Tea Leaves,2.0,In Stock
+REC-008,Lipton Masala Tea,Asia,ING-025,Black Tea Leaves,2.0,In Stock
+REC-008,Lipton Masala Tea,Asia,ING-058,Cardamom,3.5,Low Stock
+REC-008,Lipton Masala Tea,Asia,ING-059,Clove,4.2,In Stock
+REC-008,Lipton Masala Tea,Asia,ING-060,Cinnamon,2.8,In Stock
+REC-009,Kwality Walls Ice Cream – Vanilla,Asia,ING-026,Milk Solids,2.3,Low Stock
+REC-009,Kwality Walls Ice Cream – Vanilla,Asia,ING-027,Cream,2.8,Low Stock
+REC-009,Kwality Walls Ice Cream – Vanilla,Asia,ING-028,Sugar,0.4,In Stock
+REC-009,Kwality Walls Ice Cream – Vanilla,Asia,ING-029,Vegetable Fat,1.8,In Stock
+REC-009,Kwality Walls Ice Cream – Vanilla,Asia,ING-030,Flavorings,1.2,In Stock
+REC-009,Kwality Walls Ice Cream – Vanilla,Asia,ING-031,Emulsifiers,0.9,Out of Stock
+REC-009,Kwality Walls Ice Cream – Vanilla,Asia,ING-032,Stabilizers,1.0,In Stock
+REC-009,Kwality Walls Ice Cream – Vanilla,Asia,ING-033,Nuts/Fruits/Coatings,2.5,Low Stock
+REC-010,Kwality Walls Ice Cream – Chocolate,Asia,ING-026,Milk Solids,2.3,Low Stock
+REC-010,Kwality Walls Ice Cream – Chocolate,Asia,ING-027,Cream,2.8,Low Stock
+REC-010,Kwality Walls Ice Cream – Chocolate,Asia,ING-028,Sugar,0.4,In Stock
+REC-010,Kwality Walls Ice Cream – Chocolate,Asia,ING-029,Vegetable Fat,1.8,In Stock
+REC-010,Kwality Walls Ice Cream – Chocolate,Asia,ING-061,Cocoa Powder,2.2,In Stock
+REC-010,Kwality Walls Ice Cream – Chocolate,Asia,ING-031,Emulsifiers,0.9,Out of Stock
+REC-010,Kwality Walls Ice Cream – Chocolate,Asia,ING-032,Stabilizers,1.0,In Stock
+REC-010,Kwality Walls Ice Cream – Chocolate,Asia,ING-033,Nuts/Fruits/Coatings,2.5,Low Stock
+REC-011,Marmite,Europe,ING-034,Yeast Extract,1.4,In Stock
+REC-011,Marmite,Europe,ING-004,Vinegar,0.4,In Stock
+REC-011,Marmite,Europe,ING-035,Vegetable Extract,1.0,In Stock
+REC-011,Marmite,Europe,ING-036,Vitamin B Complex,3.5,Out of Stock
+REC-011,Marmite,Europe,ING-037,Natural Flavourings,0.9,In Stock
+REC-012,Marmite Reduced Salt,Europe,ING-034,Yeast Extract,1.4,In Stock
+REC-012,Marmite Reduced Salt,Europe,ING-004,Vinegar,0.4,In Stock
+REC-012,Marmite Reduced Salt,Europe,ING-035,Vegetable Extract,1.0,In Stock
+REC-012,Marmite Reduced Salt,Europe,ING-037,Natural Flavourings,0.9,In Stock
+REC-012,Marmite Reduced Salt,Europe,ING-062,Reduced Sodium Salt,0.5,In Stock
+REC-013,Bru Instant Coffee,Asia,ING-038,Coffee Extract,4.0,In Stock
+REC-013,Bru Instant Coffee,Asia,ING-039,Malt Extract,1.8,In Stock
+REC-014,Bru Strong Coffee,Asia,ING-038,Coffee Extract,4.0,In Stock
+REC-014,Bru Strong Coffee,Asia,ING-039,Malt Extract,1.8,In Stock
+REC-014,Bru Strong Coffee,Asia,ING-063,Robusta Extract,3.8,In Stock
+REC-015,Horlicks Health Drink,Asia,ING-040,Malted Barley,2.5,In Stock
+REC-015,Horlicks Health Drink,Asia,ING-041,Wheat Flour,1.1,In Stock
+REC-015,Horlicks Health Drink,Asia,ING-042,Milk Solids,2.3,Low Stock
+REC-015,Horlicks Health Drink,Asia,ING-043,Sugar,0.4,In Stock
+REC-015,Horlicks Health Drink,Asia,ING-044,Vitamin Mineral Mix,3.0,Low Stock
+REC-015,Horlicks Health Drink,Asia,ING-045,Protein Concentrate,3.2,In Stock
+REC-016,Horlicks Protein+,Asia,ING-040,Malted Barley,2.5,In Stock
+REC-016,Horlicks Protein+,Asia,ING-041,Wheat Flour,1.1,In Stock
+REC-016,Horlicks Protein+,Asia,ING-043,Sugar,0.4,In Stock
+REC-016,Horlicks Protein+,Asia,ING-044,Vitamin Mineral Mix,3.0,Low Stock
+REC-016,Horlicks Protein+,Asia,ING-045,Protein Concentrate,3.2,In Stock
+REC-016,Horlicks Protein+,Asia,ING-064,Whey Protein,4.0,Low Stock
+REC-017,Knorr Sweet Corn Soup Mix,US,ING-046,Corn Flour,1.5,In Stock
+REC-017,Knorr Sweet Corn Soup Mix,US,ING-013,Corn Starch,0.7,In Stock
+REC-017,Knorr Sweet Corn Soup Mix,US,ING-047,Milk Powder,2.4,Out of Stock
+REC-017,Knorr Sweet Corn Soup Mix,US,ING-048,Onion Powder,0.7,In Stock
+REC-017,Knorr Sweet Corn Soup Mix,US,ING-015,Spices & Herbs,0.6,In Stock
+REC-017,Knorr Sweet Corn Soup Mix,US,ING-019,Sugar,0.4,In Stock
+REC-018,Knorr Hot & Sour Soup Mix,Asia,ING-046,Corn Flour,1.5,In Stock
+REC-018,Knorr Hot & Sour Soup Mix,Asia,ING-065,Chilli Powder,0.9,In Stock
+REC-018,Knorr Hot & Sour Soup Mix,Asia,ING-048,Onion Powder,0.7,In Stock
+REC-018,Knorr Hot & Sour Soup Mix,Asia,ING-066,Soy Sauce Powder,1.8,In Stock
+REC-018,Knorr Hot & Sour Soup Mix,Asia,ING-015,Spices & Herbs,0.6,In Stock
+REC-018,Knorr Hot & Sour Soup Mix,Asia,ING-067,Dried Garlic,0.7,In Stock
+REC-019,Kissan Tomato Ketchup,Asia,ING-049,Tomato Pulp,1.8,In Stock
+REC-019,Kissan Tomato Ketchup,Asia,ING-022,Citric Acid,0.5,In Stock
+REC-019,Kissan Tomato Ketchup,Asia,ING-050,Spices Blend,0.9,In Stock
+REC-020,Kissan Spicy Ketchup,Asia,ING-049,Tomato Pulp,1.8,In Stock
+REC-020,Kissan Spicy Ketchup,Asia,ING-004,Vinegar,0.4,In Stock
+REC-020,Kissan Spicy Ketchup,Asia,ING-006,Sugar,0.4,In Stock
+REC-020,Kissan Spicy Ketchup,Asia,ING-022,Citric Acid,0.5,In Stock
+REC-020,Kissan Spicy Ketchup,Asia,ING-050,Spices Blend,0.9,In Stock
+REC-020,Kissan Spicy Ketchup,Asia,ING-068,Red Chilli Paste,1.6,Low Stock
+REC-021,Spiced Lentil Stew,India,ING-070,Toor Dal (Split Pigeon Peas),1.2,In Stock
+REC-021,Spiced Lentil Stew,India,ING-071,Tamarind Extract,0.8,In Stock
+REC-021,Spiced Lentil Stew,India,ING-072,Sambar Powder,1.5,In Stock
+REC-021,Spiced Lentil Stew,India,ING-073,Drumstick Vegetable,1.1,Low Stock
+REC-021,Spiced Lentil Stew,India,ING-074,Curry Leaves,0.2,In Stock
+REC-021,Spiced Lentil Stew,India,ING-075,Mustard Seeds,0.1,In Stock
+REC-022,Milk Rice Porridge,India,ING-076,Raw Rice,0.9,In Stock
+REC-022,Milk Rice Porridge,India,ING-077,Milk,1.2,Low Stock
+REC-022,Milk Rice Porridge,India,ING-079,Cardamom Powder,3.0,In Stock
+REC-023,Whole Wheat Bread,Europe,ING-080,Whole Wheat Flour,1.0,In Stock
+REC-023,Whole Wheat Bread,Europe,ING-081,Dry Yeast,0.5,In Stock
+REC-023,Whole Wheat Bread,Europe,ING-005,Salt,0.1,In Stock
+REC-023,Whole Wheat Bread,Europe,ING-002,Water,0.0,In Stock
+REC-024,Chicken Schnitzel,Europe,ING-082,Chicken Breast,3.5,Low Stock
+REC-024,Chicken Schnitzel,Europe,ING-083,Breadcrumbs,0.7,In Stock
+REC-024,Chicken Schnitzel,Europe,ING-084,Eggs,1.8,In Stock
+REC-024,Chicken Schnitzel,Europe,ING-085,Oil for Frying,1.2,In Stock
+REC-022,Milk Rice Porridge,India,ING-041,Wheat Flour,2.8,In Stock
+REC-022,Milk Rice Porridge,India,ING-041,Wheat Flour,0.4,In Stock
+REC-005,Kissan Mixed Fruit Jam,Asia,ING-006,Honey,0.4,In Stock
+REC-019,Kissan Tomato Ketchup,Asia,ING-006,Jaggery,0.4,In Stock
+REC-019,Kissan Tomato Ketchup,Asia,ING-006,Jaggery,0.4,In Stock

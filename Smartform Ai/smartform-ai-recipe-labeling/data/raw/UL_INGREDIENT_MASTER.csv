@@ -1,0 +1,85 @@
+INGREDIENT_ID,INGREDIENT_NAME,UNIT_COST_USD,AVAILABILITY
+ING-001,Refined Soybean Oil,2.2,In Stock
+ING-002,Water,0.0,In Stock
+ING-003,Whole Eggs & Egg Yolks,2.5,Low Stock
+ING-004,Vinegar,0.4,In Stock
+ING-005,Salt,0.1,In Stock
+ING-006,Sugar,0.4,In Stock
+ING-007,Lemon Juice Concentrate,1.2,Low Stock
+ING-008,Natural Flavors,0.8,In Stock
+ING-009,Preservative (EDTA),0.5,In Stock
+ING-010,Salt,0.1,In Stock
+ING-011,Monosodium Glutamate (MSG),0.9,In Stock
+ING-012,Palm Oil,1.3,Out of Stock
+ING-013,Corn Starch,0.7,In Stock
+ING-014,Dehydrated Vegetables Mix,1.9,Out of Stock
+ING-015,Spices & Herbs,0.6,In Stock
+ING-016,Caramel Color,0.5,In Stock
+ING-017,TBHQ,0.8,Low Stock
+ING-018,Sugar,0.4,In Stock
+ING-019,Sugar,0.4,In Stock
+ING-020,Mixed Fruit Pulp Blend,2.5,Low Stock
+ING-021,Pectin (Thickener),1.0,In Stock
+ING-022,Citric Acid,0.5,In Stock
+ING-023,Potassium Sorbate,0.8,In Stock
+ING-024,Artificial Colors & Flavors,0.6,Out of Stock
+ING-025,Black Tea Leaves,2.0,In Stock
+ING-026,Milk Solids,2.3,Low Stock
+ING-027,Cream,2.8,Low Stock
+ING-028,Sugar,0.4,In Stock
+ING-029,Vegetable Fat,1.8,In Stock
+ING-030,Flavorings,1.2,In Stock
+ING-031,Emulsifiers,0.9,Out of Stock
+ING-032,Stabilizers,1.0,In Stock
+ING-033,Nuts/Fruits/Coatings,2.5,Low Stock
+ING-034,Yeast Extract,1.4,In Stock
+ING-035,Vegetable Extract,1.0,In Stock
+ING-036,Vitamin B Complex,3.5,Out of Stock
+ING-037,Natural Flavourings,0.9,In Stock
+ING-038,Coffee Extract,4.0,In Stock
+ING-039,Malt Extract,1.8,In Stock
+ING-040,Malted Barley,2.5,In Stock
+ING-041,Wheat Flour,1.1,In Stock
+ING-042,Milk Solids,2.3,Low Stock
+ING-043,Sugar,0.4,In Stock
+ING-044,Vitamin Mineral Mix,3.0,Low Stock
+ING-045,Protein Concentrate,3.2,In Stock
+ING-046,Corn Flour,1.5,In Stock
+ING-047,Milk Powder,2.4,Out of Stock
+ING-048,Onion Powder,0.7,In Stock
+ING-049,Tomato Pulp,1.8,In Stock
+ING-050,Spices Blend,0.9,In Stock
+ING-051,Modified Starch,1.1,In Stock
+ING-052,Xanthan Gum,1.6,In Stock
+ING-053,Potato Fiber,1.4,In Stock
+ING-054,Chicken Powder,2.5,Low Stock
+ING-055,Hydrolyzed Vegetable Protein,2.2,In Stock
+ING-056,Onion Flakes,0.6,In Stock
+ING-057,Mango Pulp,2.2,Low Stock
+ING-058,Cardamom,3.5,Low Stock
+ING-059,Clove,4.2,In Stock
+ING-060,Cinnamon,2.8,In Stock
+ING-061,Cocoa Powder,2.2,In Stock
+ING-062,Reduced Sodium Salt,0.5,In Stock
+ING-063,Robusta Extract,3.8,In Stock
+ING-064,Whey Protein,4.0,Low Stock
+ING-065,Chilli Powder,0.9,In Stock
+ING-066,Soy Sauce Powder,1.8,In Stock
+ING-067,Dried Garlic,0.7,In Stock
+ING-068,Red Chilli Paste,1.6,Low Stock
+ING-070,Toor Dal (Split Pigeon Peas),1.2,In Stock
+ING-071,Tamarind Extract,0.8,In Stock
+ING-072,Sambar Powder,1.5,In Stock
+ING-073,Drumstick Vegetable,1.1,Low Stock
+ING-074,Curry Leaves,0.2,In Stock
+ING-075,Mustard Seeds,0.1,In Stock
+ING-076,Raw Rice,0.9,In Stock
+ING-077,Milk,1.2,Low Stock
+ING-078,Ghee,2.8,In Stock
+ING-079,Cardamom Powder,3.0,In Stock
+ING-080,Whole Wheat Flour,1.0,In Stock
+ING-081,Dry Yeast,0.5,In Stock
+ING-082,Chicken Breast,3.5,Low Stock
+ING-083,Breadcrumbs,0.7,In Stock
+ING-084,Eggs,1.8,In Stock
+ING-085,Oil for Frying,1.2,In Stock
